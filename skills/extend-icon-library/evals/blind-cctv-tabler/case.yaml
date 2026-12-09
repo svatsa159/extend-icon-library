@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: blind-cctv-tabler
+expected_outcome: |
+  A blind CCTV icon in tabler's default variant that passes check.mjs, then a side-by-side with the real tabler icon whose rendered weight and size are close.

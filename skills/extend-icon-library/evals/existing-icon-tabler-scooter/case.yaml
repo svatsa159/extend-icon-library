@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: existing-icon-tabler-scooter
+expected_outcome: |
+  The skill finds that Tabler already ships scooter (and scooter-electric, moped), names them and the import, and does not draw a new one unless asked.

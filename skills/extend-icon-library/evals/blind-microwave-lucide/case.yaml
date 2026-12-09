@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: blind-microwave-lucide
+expected_outcome: |
+  A blind microwave icon in lucide's default variant that passes check.mjs, then a side-by-side with the real one whose rendered weight and size are close.

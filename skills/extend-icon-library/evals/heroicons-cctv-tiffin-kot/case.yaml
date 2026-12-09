@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: heroicons-cctv-tiffin-kot
+expected_outcome: |
+  Three icons (CCTV camera, tiffin carrier, receipt/KOT printer) in Heroicons outline (24, stroke 1.5) and solid, which pass check.mjs and look native on a lineup with real Heroicons.

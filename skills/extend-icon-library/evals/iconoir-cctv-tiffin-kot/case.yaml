@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: iconoir-cctv-tiffin-kot
+expected_outcome: |
+  Three icons in Iconoir regular (24, stroke 1.5) and solid, passing check.mjs and looking native on a lineup.

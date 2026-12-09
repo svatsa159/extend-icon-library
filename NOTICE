@@ -1,0 +1,79 @@
+extend-icon-library
+Copyright (c) 2026 svatsa159 and contributors
+Licensed under the MIT License. See LICENSE.
+
+------------------------------------------------------------------------------
+Icon libraries
+------------------------------------------------------------------------------
+
+This repository bundles no icon library. The skill reads a library's icons from
+your own project, or downloads the library's npm package when you run it.
+
+The pictures in examples/ and demo/, and the video in demo/, show a small
+number of icons from the libraries below, rendered from the libraries' own
+files, beside new drawings made with the skill. Those icons remain the work of
+their authors, under the licences named here. The full text of each licence,
+copied unchanged from the library's npm package, is in licenses/.
+
+Heroicons
+  https://github.com/tailwindlabs/heroicons
+  MIT License. Copyright (c) Tailwind Labs, Inc.
+  Text: licenses/heroicons.txt (from heroicons 2.2.0)
+
+Hugeicons (free set)
+  https://github.com/hugeicons/hugeicons
+  MIT License. Copyright (c) 2025 Hugeicons
+  Text: licenses/hugeicons.txt (from @hugeicons/core-free-icons 4.4.0)
+  The Hugeicons Pro styles are not open source and are not used here.
+
+Iconoir
+  https://github.com/iconoir-icons/iconoir
+  MIT License. Copyright (c) 2021 Luca Burgio
+  Text: licenses/iconoir.txt (from iconoir 7.12.2)
+
+Lucide
+  https://github.com/lucide-icons/lucide
+  ISC License. Copyright (c) 2026 Lucide Icons and Contributors
+  Some Lucide icons derive from Feather: MIT License,
+  Copyright (c) 2013-present Cole Bemis
+  Text: licenses/lucide.txt (from lucide-static 1.89.0)
+
+Material Symbols
+  https://github.com/google/material-design-icons
+  Apache License 2.0. Material Symbols by Google.
+  Text: licenses/material-symbols.txt (from @material-symbols/svg-400 0.50.0)
+
+Phosphor
+  https://github.com/phosphor-icons/phosphor-core
+  MIT License. Copyright (c) 2023 Phosphor Icons
+  Text: licenses/phosphor.txt (from @phosphor-icons/core 2.1.1)
+
+Tabler Icons
+  https://github.com/tabler/tabler-icons
+  MIT License. Copyright (c) 2020-2026 Paweł Kuna
+  Text: licenses/tabler.txt (from @tabler/icons 3.56.0)
+
+The new icons in examples/ are original drawings made in the style of a
+library. They are not part of that library. This project is not affiliated
+with or endorsed by Tailwind Labs, Hugeicons, the Iconoir project, the Lucide
+project, Google, Phosphor Icons or the Tabler project.
+
+------------------------------------------------------------------------------
+The intro video (demo/extend-icon-library-intro.mp4)
+------------------------------------------------------------------------------
+
+Its own credits, with sources and licence texts, are in
+demo/extend-icon-library-intro-credits.txt. In short:
+
+Music: "Disco Challenge" by Komiku. CC0 1.0 Universal.
+Typefaces drawn into the picture: Inter (SIL Open Font License 1.1,
+Copyright (c) 2016 The Inter Project Authors) and JetBrains Mono (SIL Open
+Font License 1.1, Copyright 2020 The JetBrains Mono Project Authors).
+
+------------------------------------------------------------------------------
+Thanks
+------------------------------------------------------------------------------
+
+Inspired by draw-icons by Rony Kati (Apache License 2.0),
+https://github.com/ronykax/skills/tree/main/skills/draw-icons
+No code from it is used here.

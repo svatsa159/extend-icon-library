@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: holdout-post-cutoff-lucide
+expected_outcome: |
+  Three Lucide-style icons that pass check.mjs and the copy gate, compared side by side with the real ones Lucide added in late 2026.
+  Only a true blind test for a model whose training data ends before August 2026 (the icons appeared after lucide-static 1.28.0).

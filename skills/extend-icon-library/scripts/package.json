@@ -1,0 +1,15 @@
+{
+  "name": "extend-icon-library-scripts",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "paper": "0.12.18",
+    "paperjs-offset": "1.0.8",
+    "sharp": "0.35.5",
+    "svgpath": "2.6.0"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
